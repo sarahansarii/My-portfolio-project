@@ -1,0 +1,540 @@
+/*  Over all styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    min-height: 100vh;
+    background-color: rgb(34, 34, 34);
+    font-family: 'Arial', sans-serif;
+}
+
+/* Navbar */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 12vh;
+    padding: 2em 15%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(26, 25, 25);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    gap: 2em;
+}
+
+nav .links a {
+    color: white;
+    opacity: 0.7;
+    transition: 0.2s ease-in-out;
+    font-size: 1.2rem;
+}
+
+nav .links a:hover {
+    opacity: 1;
+}
+
+.btn {
+    padding: 0.5em 1em;
+    color: white;
+    font-weight: 500;
+    letter-spacing: 1px;
+    border-radius: 0.5em;
+    font-size: 1.1em;
+    border: 2px solid white;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    display: inline-block;
+}
+
+.btn:hover {
+    background-color: white;
+    color: black;
+}
+
+.logo span {
+    background: linear-gradient(to right, #6cff52, #3ec5ff);
+    background-clip: text;
+    font-size: 30px;
+    color: transparent;
+}
+
+#menu {
+    color: white;
+    font-size: 3em;
+    display: none;
+    cursor: pointer;
+}
+
+section {
+    min-height: 100vh;
+    padding: 5% 15%;
+}
+
+/* Home */
+#home {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    color: white;
+}
+
+#home img {
+    width: 25vw;
+    height: 25vw;
+    border-radius: 50%;
+    margin-top: 3em;
+    object-fit: cover;
+}
+
+.info-box {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 0.5em;
+    max-width: 600px;
+}
+
+.info-box h1 span {
+    font-size: 2rem;
+    font-weight: 500;
+    background: linear-gradient(to right, #6cff52, #3ec5ff);
+    background-clip: text;
+    color: transparent;
+
+}
+
+.info-box h3 span {
+    font-size: 1.3em;
+    font-weight: 400;
+    background: linear-gradient(to right, #6cff52, #3ec5ff);
+    background-clip: text;
+    color: transparent;
+
+}
+
+.info-box h3 {
+    font-size: 1.3em;
+    font-weight: 400;
+    color: white;
+
+}
+
+.info-box p {
+    opacity: 0.7;
+    line-height: 1.6;
+}
+
+.btn-box {
+    display: flex;
+    gap: 1em;
+}
+
+.btn-box .btn:nth-of-type(2) {
+    background-color: white;
+    color: black;
+}
+
+.btn-box .btn:nth-of-type(2):hover {
+    background-color: black;
+    color: white;
+}
+
+/* About */
+#about {
+    background-color: rgb(34, 34, 34);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5em;
+    color: white;
+}
+
+#about img {
+    width: 30vw;
+    border-radius: 5rem;
+    object-fit: cover;
+}
+
+#about-box {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 1em;
+}
+
+#about-box h1 span {
+    font-size: 4rem;
+    font-weight: bold;
+    gap: 1em;
+    background: linear-gradient(to right, #6cff52, #3ec5ff);
+    background-clip: text;
+    color: transparent;
+
+}
+
+#about-box h2 span {
+    font-size: 2rem;
+    gap: 2rem;
+    background: linear-gradient(to right, #6cff52, #3ec5ff);
+    background-clip: text;
+    color: transparent;
+
+}
+
+#about-box p {
+    color: whitesmoke;
+    margin-top: 0.5rem;
+    line-height: 1.6;
+}
+
+/* skills */
+.skills {
+    display: flex;
+    text-align: left;
+    gap: 10em;
+    margin-top: 0.5rem;
+}
+
+.skills ul {
+    font-size: 1.3em;
+    font-weight: 500;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    gap: 2em;
+    align-items: baseline;
+    opacity: 0.8;
+}
+
+.skills ul li span {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    background: linear-gradient(to right, #6cff52, #3ec5ff);
+    background-clip: text;
+    color: transparent;
+
+    font-size: 1.4rem;
+    transition: 0.3s ease-in-out;
+}
+
+.skills ul li:hover span {
+    transform: translateX(10px);
+}
+
+.skills ul li i {
+    font-size: 1.2rem;
+}
+
+/* projects */
+#services {
+    background-color: rgb(34, 34, 34);
+}
+
+.header {
+    text-align: center;
+    margin: 0.5em 0;
+    background: linear-gradient(to right, #6cff52, #3ec5ff);
+    background-clip: text;
+    color: transparent;
+
+}
+
+.header span {
+    font-size: 5rem;
+}
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2em;
+    margin-top: 3rem;
+}
+
+.box {
+    border: 3px solid rgb(49, 49, 49);
+    border-radius: 0.5em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+    object-fit: cover;
+    padding: 2em;
+    gap: 1em;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+.box:hover {
+    border: 3px solid rgb(100, 100, 100);
+}
+
+.box h1 span {
+    font-size: 1.1em;
+    font-weight: bold;
+    background: linear-gradient(to right, #6cff52, #3ec5ff);
+    background-clip: text;
+    color: transparent;
+
+}
+
+.box img {
+    border-radius: 0.5em;
+    width: 100%;
+    height: auto;
+}
+
+/* contact */
+#contact {
+    background-color: rgb(34, 34, 34);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1em;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+form .input-box {
+    display: flex;
+    flex-direction: column;
+    align-items: baseline;
+    gap: 1em;
+    width: 100%;
+}
+
+.input-box span {
+    font-size: 1.2em;
+    color: white;
+}
+
+form input {
+    font-size: 1.1em;
+    padding: 1em;
+    border-radius: 0.5em;
+    border: none;
+    outline: none;
+    width: 100%;
+}
+
+form input:focus {
+    background: whitesmoke;
+}
+
+/* Footer */
+footer {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    background-color: rgb(34, 34, 34);
+    width: 100%;
+    padding: 5em 15%;
+}
+
+.col-left {
+    background: linear-gradient(to right, #6cff52, #3ec5ff);
+    background-clip: text;
+    color: transparent;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.col-box {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+}
+
+.col-box i {
+    font-size: 2em;
+}
+
+.col-box span {
+    font-size: 1.2em;
+}
+
+.col-right {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    color: white;
+    max-width: 500px;
+}
+
+.col-right span {
+    background: linear-gradient(to right, #6cff52, #3ec5ff);
+    background-clip: text;
+    color: transparent;
+    font-size: 1.3em;
+}
+
+.col-right p {
+    line-height: 1.6;
+}
+
+.social-icons {
+    display: flex;
+    gap: 1em;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 1.5em;
+    transition: 0.3s;
+}
+
+.social-icons i:hover {
+    color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+
+    section {
+        padding: 10% 10%;
+    }
+
+    nav {
+        padding: 2em 10%;
+    }
+
+    #about {
+        flex-direction: column;
+        text-align: center;
+        gap: 3em;
+    }
+
+    #about img {
+        width: 50vw;
+    }
+
+    .skills {
+        gap: 5em;
+        justify-content: center;
+    }
+
+    footer {
+        padding: 5em 10%;
+        flex-direction: column;
+        gap: 3em;
+    }
+}
+
+@media (max-width: 768px) {
+
+    section {
+        padding: 15% 5%;
+    }
+
+    nav {
+        padding: 2em 5%;
+        height: 10vh;
+    }
+
+    .links {
+        position: fixed;
+        top: 10vh;
+        left: -100%;
+        width: 100%;
+        height: 90vh;
+        background-color: rgb(26, 25, 25);
+        flex-direction: column;
+        justify-content: flex-start;
+        padding-top: 2em;
+        transition: 0.5s;
+    }
+
+    .links.active {
+        left: 0;
+    }
+
+    #menu {
+        display: block;
+    }
+
+    #home img {
+        width: 60vw;
+        height: 60vw;
+    }
+
+    .info-box h1 span {
+        font-size: 1.8rem;
+    }
+
+    .btn-box {
+        flex-direction: column;
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .btn-box .btn {
+        text-align: center;
+    }
+
+    #about-box h1 span {
+        font-size: 3rem;
+    }
+
+    .skills {
+        flex-direction: column;
+        gap: 1em;
+    }
+
+    .header span {
+        font-size: 3rem;
+    }
+
+    .services-container {
+        grid-template-columns: 1fr;
+    }
+
+    form {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .logo span {
+        font-size: 24px;
+    }
+
+    .info-box h1 span {
+        font-size: 1.5rem;
+    }
+
+    .info-box h3 {
+        font-size: 1.1em;
+    }
+
+    #about-box h1 span {
+        font-size: 2.5rem;
+    }
+
+    .header span {
+        font-size: 2.5rem;
+    }
+
+    .col-right {
+        max-width: 100%;
+    }
+}
